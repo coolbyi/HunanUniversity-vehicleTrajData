@@ -10,4 +10,6 @@ Due to the substantial volume of vehicle trajectory data and restrictions impose
 
 Further information on the vehicle trajectory dataset and the data access procedure is available at https://github.com/HunanUniversityZhuXiao/PrivateCarTrajectoryData.
 
+The data, code, and replication guide supporting this study are available at https://github.com/coolbyi/HunanUniversity-vehicleTrajData.
+
 For further inquiries or data requests, please contact the authors at zhxiao@hnu.edu.cn or littlegangwu@163.com.
